@@ -1,0 +1,18 @@
+# Python environment
+.venv/
+venv/
+
+# Temporary files
+__pycache__/
+*.py[cod]
+
+# Secret credentials
+.env
+.env.*
+
+# Database and personal certificate data
+*.db
+*.sqlite3
+
+# IDE files
+.vscode/
